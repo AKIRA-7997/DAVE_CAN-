@@ -1,0 +1,1484 @@
+[gd_scene load_steps=213 format=2]
+
+[ext_resource path="res://sprites/Idle.png" type="Texture" id=1]
+[ext_resource path="res://tiles.tres" type="TileSet" id=2]
+[ext_resource path="res://sprites/walk_Right_Down.png" type="Texture" id=3]
+[ext_resource path="res://sprites/walk_Down.png" type="Texture" id=4]
+[ext_resource path="res://sprites/walk_Left_Down.png" type="Texture" id=5]
+[ext_resource path="res://sprites/walk_Up.png" type="Texture" id=6]
+[ext_resource path="res://scripts/player.gd" type="Script" id=7]
+[ext_resource path="res://sprites/sprite_furnitures/016_fancy_bed.png" type="Texture" id=8]
+[ext_resource path="res://sprites/sprite_furnitures/059_grand_piano.png" type="Texture" id=9]
+[ext_resource path="res://sprites/sprite_furnitures/007_bench.png" type="Texture" id=10]
+[ext_resource path="res://sprites/sprite_furnitures/035_long_bench.png" type="Texture" id=11]
+[ext_resource path="res://sprites/sprite_furnitures/065_grandfather_clock.png" type="Texture" id=12]
+[ext_resource path="res://sprites/dave_transparent.png" type="Texture" id=13]
+[ext_resource path="res://scripts/enemy.gd" type="Script" id=14]
+[ext_resource path="res://scenes/main_base.tscn" type="PackedScene" id=15]
+[ext_resource path="res://dog.gd" type="Script" id=16]
+[ext_resource path="res://sprites/wolfsheet.png" type="Texture" id=17]
+[ext_resource path="res://sprites/sprite_furnitures/017_potted_plant.png" type="Texture" id=18]
+[ext_resource path="res://sprites/sprite_furnitures/086_old_tv.png" type="Texture" id=19]
+[ext_resource path="res://sprites/sprite_furnitures/052_gold_console_table.png" type="Texture" id=20]
+[ext_resource path="res://sprites/sprite_furnitures/037_ornate_dresser.png" type="Texture" id=21]
+[ext_resource path="res://sprites/sprite_furnitures/087_stone_fireplace.png" type="Texture" id=22]
+[ext_resource path="res://sprites/fire_transparent.png" type="Texture" id=23]
+[ext_resource path="res://fireplace.gd" type="Script" id=24]
+[ext_resource path="res://sprites/sprite_furnitures/083_arcade_cabinet.png" type="Texture" id=25]
+[ext_resource path="res://sprites/sprite_furnitures/073_clawfoot_tub.png" type="Texture" id=26]
+[ext_resource path="res://sprites/sprite_furnitures/064_globe.png" type="Texture" id=27]
+[ext_resource path="res://sprites/sprite_furnitures/031_cabinet_doors.png" type="Texture" id=28]
+[ext_resource path="res://sprites/sprite_furnitures/050_leafy_plant_2.png" type="Texture" id=29]
+[ext_resource path="res://sprites/sprite_furnitures/090_boombox.png" type="Texture" id=30]
+[ext_resource path="res://sprites/sprite_furnitures/034_stool_and_bench.png" type="Texture" id=31]
+[ext_resource path="res://sprites/sprite_furnitures/022_gold_statue.png" type="Texture" id=32]
+[ext_resource path="res://scenes/interactions.gd" type="Script" id=33]
+[ext_resource path="res://sprites/key_1.png" type="Texture" id=34]
+[ext_resource path="res://scenes/key_wooden.gd" type="Script" id=35]
+[ext_resource path="res://sprites/key2.png" type="Texture" id=36]
+[ext_resource path="res://scenes/key_copper.gd" type="Script" id=37]
+[ext_resource path="res://sprites/key3.png" type="Texture" id=38]
+[ext_resource path="res://scenes/key_gold.gd" type="Script" id=39]
+[ext_resource path="res://sprites/door.png" type="Texture" id=40]
+[ext_resource path="res://door.gd" type="Script" id=41]
+[ext_resource path="res://scenes/pause_ui.gd" type="Script" id=42]
+
+[sub_resource type="PhysicsMaterial" id=57]
+
+[sub_resource type="RectangleShape2D" id=58]
+extents = Vector2( 21.75, 6 )
+
+[sub_resource type="PhysicsMaterial" id=62]
+
+[sub_resource type="RectangleShape2D" id=63]
+extents = Vector2( 44.5, 52.5 )
+
+[sub_resource type="AtlasTexture" id=130]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 160, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=131]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 320, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=132]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 0, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=101]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 480, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=102]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 640, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=103]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 800, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=104]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 960, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=105]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 1120, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=106]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 0, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=107]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 160, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=108]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 320, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=109]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 480, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=110]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 640, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=111]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 800, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=112]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 960, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=113]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 1120, 0, 160, 142 )
+
+[sub_resource type="AtlasTexture" id=114]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 0, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=115]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 160, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=116]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 320, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=117]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 480, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=118]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 640, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=119]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 800, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=120]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 960, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=121]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 1120, 304, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=123]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 160, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=124]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 320, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=125]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 480, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=126]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 640, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=122]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 0, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=127]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 800, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=128]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 960, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=129]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 1120, 456, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=33]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 0, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=34]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 160, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=35]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 320, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=36]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 480, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=37]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 640, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=38]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 800, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=39]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 960, 152, 160, 152 )
+
+[sub_resource type="AtlasTexture" id=40]
+flags = 4
+atlas = ExtResource( 13 )
+region = Rect2( 1120, 152, 160, 152 )
+
+[sub_resource type="SpriteFrames" id=133]
+animations = [ {
+"frames": [ SubResource( 130 ), SubResource( 131 ), SubResource( 132 ), SubResource( 101 ), SubResource( 102 ), SubResource( 103 ), SubResource( 104 ), SubResource( 105 ) ],
+"loop": true,
+"name": "idle",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 106 ), SubResource( 107 ), SubResource( 108 ), SubResource( 109 ), SubResource( 110 ), SubResource( 111 ), SubResource( 112 ), SubResource( 113 ) ],
+"loop": true,
+"name": "walk_D",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 114 ), SubResource( 115 ), SubResource( 116 ), SubResource( 117 ), SubResource( 118 ), SubResource( 119 ), SubResource( 120 ), SubResource( 121 ) ],
+"loop": true,
+"name": "walk_L",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 123 ), SubResource( 124 ), SubResource( 125 ), SubResource( 126 ), SubResource( 122 ), SubResource( 127 ), SubResource( 128 ), SubResource( 129 ) ],
+"loop": true,
+"name": "walk_R",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 33 ), SubResource( 34 ), SubResource( 35 ), SubResource( 36 ), SubResource( 37 ), SubResource( 38 ), SubResource( 39 ), SubResource( 40 ) ],
+"loop": true,
+"name": "walk_U",
+"speed": 15.0
+} ]
+
+[sub_resource type="CapsuleShape2D" id=134]
+radius = 4.0
+height = 9.0
+
+[sub_resource type="RectangleShape2D" id=210]
+extents = Vector2( 5.5, 10 )
+
+[sub_resource type="PhysicsMaterial" id=60]
+
+[sub_resource type="RectangleShape2D" id=61]
+extents = Vector2( 15.5, 50.5 )
+
+[sub_resource type="NavigationPolygon" id=135]
+vertices = PoolVector2Array( 837, 1025, 892, 1023, 1863, 1027, 1910, 1099, -41, 1117, 795, 1027, 467, 71, 832, 31, 892, 30, 1074, 34, 1076, 93, 887, 732, 837, 793, 795, 793, 735, 731, 384, 419, 385, 478, 351, 478, 220, 457, 220, 438, 350, 419, 1349, 153, 1374, 105, 1373.6, 171.738, 1907, -28, 1859, -7, 1380, -13, 1346, 0, 209, 167, 209, 148, 350, 37, 259, 283, 36, 34, 162, 150, 36, 283, 164, 167, 259, 325, 642, 772, 642, 732, 701, 731, 702, 983, 1342, -134, 1359, -169, 392, -175, 404, -134, 390, -13, 412, -3, 1157, 37, 1311, 31, 1304, 54, 1243, 106, 1164, 92, 34, 985, 92, 770, 32, 615, 95, 732, 350, 613, 350, 732, 258, 608, 319, 611, 314, 570, 257, 570, 1598, 569, 1514, 159, 1782, 64, 1823, 59, 1820, 146, 1654, 566, 1608, 610, 1309, -93, 1315, -7, 893, -7, 449, -96, 452, -4, 830, -1, 1659, 617, 1820, 618, 1816, 727, 1500, 727, 464, 35, 383, 34, 386, 37, 1500, 924, 1501, 988, 1442, 989, 1442, 921, 1448, 867, 1499, 868, 932, 770, 1405, 774, 1403, 867, 930, 989, 1404, 988, 1404, 921, 385, 735, 35, 564, 33, 325, 171, 437, 1820, 567, 351, 570, 169, 458, 1411, 567, 1412, 159, 1539, 867, 1540, 774, 1815, 776, 1817, 984, 1541, 988, 1539, 924, 1443, 731, 1516, 50, 1779, 45, 448, -1, -3, 1, -32, -10, -4, 1030, 742, 1022, 1371, 607, 1246, 149, 384, 71 )
+polygons = [ PoolIntArray( 0, 1, 2, 3, 4, 5 ), PoolIntArray( 6, 7, 8, 9, 10, 11, 12, 13, 14 ), PoolIntArray( 15, 16, 17, 18, 19, 20 ), PoolIntArray( 21, 22, 23 ), PoolIntArray( 24, 3, 2, 25 ), PoolIntArray( 26, 24, 25, 27 ), PoolIntArray( 28, 29, 30, 20, 31 ), PoolIntArray( 32, 30, 29, 33 ), PoolIntArray( 34, 32, 33, 35 ), PoolIntArray( 31, 34, 35, 28 ), PoolIntArray( 36, 31, 20 ), PoolIntArray( 37, 38, 39, 40 ), PoolIntArray( 26, 27, 41, 42 ), PoolIntArray( 43, 42, 41, 44 ), PoolIntArray( 45, 43, 44, 46 ), PoolIntArray( 47, 48, 49, 50, 51 ), PoolIntArray( 37, 40, 52, 53 ), PoolIntArray( 53, 52, 54, 55 ), PoolIntArray( 56, 57, 55, 54, 58, 59 ), PoolIntArray( 60, 59, 58, 61 ), PoolIntArray( 62, 63, 64, 65, 66, 67, 68 ), PoolIntArray( 69, 70, 71, 72 ), PoolIntArray( 73, 72, 71, 74 ), PoolIntArray( 1, 0, 12, 11 ), PoolIntArray( 75, 76, 77, 78 ), PoolIntArray( 7, 6, 79 ), PoolIntArray( 80, 7, 79 ), PoolIntArray( 80, 79, 81 ), PoolIntArray( 82, 83, 84, 85, 86, 87 ), PoolIntArray( 88, 89, 90, 91 ), PoolIntArray( 92, 91, 90, 93 ), PoolIntArray( 93, 90, 86, 85 ), PoolIntArray( 38, 94, 16, 6, 39 ), PoolIntArray( 95, 96, 36, 97 ), PoolIntArray( 66, 98, 67 ), PoolIntArray( 17, 99, 60, 18 ), PoolIntArray( 18, 60, 61, 95, 100 ), PoolIntArray( 101, 102, 63, 62 ), PoolIntArray( 103, 104, 105, 106, 107, 108 ), PoolIntArray( 87, 103, 108, 82 ), PoolIntArray( 78, 87, 86, 109 ), PoolIntArray( 63, 110, 111, 64 ), PoolIntArray( 71, 8, 7, 74 ), PoolIntArray( 73, 74, 112, 46 ), PoolIntArray( 46, 112, 113 ), PoolIntArray( 45, 46, 113, 114 ), PoolIntArray( 4, 114, 113, 115 ), PoolIntArray( 5, 4, 115, 116 ), PoolIntArray( 13, 5, 116, 14 ), PoolIntArray( 68, 67, 75, 78 ), PoolIntArray( 117, 68, 78, 109, 11 ), PoolIntArray( 51, 50, 118, 11, 10 ), PoolIntArray( 21, 23, 117, 11, 118 ), PoolIntArray( 6, 14, 39 ), PoolIntArray( 119, 6, 16, 15 ), PoolIntArray( 80, 81, 119 ), PoolIntArray( 15, 80, 119 ), PoolIntArray( 36, 20, 19, 97 ), PoolIntArray( 95, 97, 100 ) ]
+outlines = [ PoolVector2Array( 390, -13, 392, -175, 1359, -169, 1380, -13, 1907, -28, 1910, 1099, -41, 1117, -32, -10 ), PoolVector2Array( 452, -4, 449, -96, 1309, -93, 1315, -7, 893, -7, 892, 30, 1074, 34, 1076, 93, 1164, 92, 1157, 37, 1311, 31, 1304, 54, 1243, 106, 1246, 149, 1349, 153, 1374, 105, 1373.6, 171.738, 1371, 607, 1608, 610, 1598, 569, 1411, 567, 1412, 159, 1514, 159, 1516, 50, 1779, 45, 1782, 64, 1823, 59, 1820, 146, 1820, 567, 1654, 566, 1659, 617, 1820, 618, 1816, 727, 1500, 727, 1499, 868, 1539, 867, 1540, 774, 1815, 776, 1817, 984, 1541, 988, 1539, 924, 1500, 924, 1501, 988, 1442, 989, 1442, 921, 1404, 921, 1404, 988, 930, 989, 932, 770, 1405, 774, 1403, 867, 1448, 867, 1443, 731, 887, 732, 892, 1023, 1863, 1027, 1859, -7, 1346, 0, 1342, -134, 404, -134, 412, -3 ), PoolVector2Array( 448, -1, 830, -1, 832, 31, 383, 34, 384, 419, 350, 419, 350, 37, 36, 34, 36, 283, 259, 283, 259, 325, 33, 325, 35, 564, 257, 570, 258, 608, 32, 615, 34, 985, 702, 983, 701, 731, 735, 731, 742, 1022, -4, 1030, -3, 1 ), PoolVector2Array( 351, 478, 385, 478, 385, 735, 642, 732, 642, 772, 92, 770, 95, 732, 350, 732, 350, 613, 319, 611, 314, 570, 351, 570 ), PoolVector2Array( 795, 793, 837, 793, 837, 1025, 795, 1027 ), PoolVector2Array( 171, 437, 220, 438, 220, 457, 169, 458 ), PoolVector2Array( 162, 150, 209, 148, 209, 167, 164, 167 ), PoolVector2Array( 464, 35, 467, 71, 384, 71, 386, 37 ) ]
+
+[sub_resource type="PhysicsMaterial" id=55]
+
+[sub_resource type="RectangleShape2D" id=56]
+extents = Vector2( 33, 18 )
+
+[sub_resource type="AtlasTexture" id=137]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 0, 64, 38 )
+
+[sub_resource type="AtlasTexture" id=138]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 0, 64, 38 )
+
+[sub_resource type="AtlasTexture" id=139]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 0, 0, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=140]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 32, 0, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=141]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 64, 0, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=142]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 96, 0, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=143]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 128, 0, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=144]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 320, 240, 64, 48 )
+
+[sub_resource type="AtlasTexture" id=145]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 384, 240, 64, 48 )
+
+[sub_resource type="AtlasTexture" id=146]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 48, 64, 48 )
+
+[sub_resource type="AtlasTexture" id=147]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 448, 48, 64, 48 )
+
+[sub_resource type="AtlasTexture" id=148]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 160, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=149]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 192, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=150]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 0, 64, 33, 64 )
+
+[sub_resource type="AtlasTexture" id=151]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 33, 64, 33, 64 )
+
+[sub_resource type="AtlasTexture" id=152]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 66, 64, 33, 64 )
+
+[sub_resource type="AtlasTexture" id=153]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 99, 64, 33, 64 )
+
+[sub_resource type="AtlasTexture" id=154]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 384, 320, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=155]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 448, 320, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=156]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 320, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=157]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 576, 320, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=158]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 384, 128, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=159]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 448, 128, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=160]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 128, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=161]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 576, 128, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=162]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 160, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=163]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 192, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=164]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 224, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=165]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 256, 64, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=166]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 0, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=167]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 32, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=168]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 64, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=169]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 96, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=170]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 320, 288, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=171]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 384, 288, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=172]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 448, 288, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=173]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 288, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=174]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 576, 288, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=175]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 320, 96, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=176]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 384, 96, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=177]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 448, 96, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=42]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 512, 96, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=43]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 576, 96, 64, 32 )
+
+[sub_resource type="AtlasTexture" id=178]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 160, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=179]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 192, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=180]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 224, 128, 32, 64 )
+
+[sub_resource type="AtlasTexture" id=181]
+flags = 4
+atlas = ExtResource( 17 )
+region = Rect2( 256, 128, 32, 64 )
+
+[sub_resource type="SpriteFrames" id=182]
+animations = [ {
+"frames": [  ],
+"loop": true,
+"name": "",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 137 ), SubResource( 138 ) ],
+"loop": true,
+"name": "idle_sleep",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 139 ), SubResource( 140 ), SubResource( 141 ), SubResource( 142 ), SubResource( 143 ) ],
+"loop": true,
+"name": "idle_st_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 144 ), SubResource( 145 ) ],
+"loop": true,
+"name": "idle_st_l",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 146 ), SubResource( 147 ) ],
+"loop": true,
+"name": "idle_st_r",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 148 ), SubResource( 149 ) ],
+"loop": true,
+"name": "idle_st_up",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 150 ), SubResource( 151 ), SubResource( 152 ), SubResource( 153 ) ],
+"loop": true,
+"name": "r_d_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 154 ), SubResource( 155 ), SubResource( 156 ), SubResource( 157 ) ],
+"loop": true,
+"name": "r_l_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 158 ), SubResource( 159 ), SubResource( 160 ), SubResource( 161 ) ],
+"loop": true,
+"name": "r_r_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 162 ), SubResource( 163 ), SubResource( 164 ), SubResource( 165 ) ],
+"loop": true,
+"name": "r_u_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 166 ), SubResource( 167 ), SubResource( 168 ), SubResource( 169 ) ],
+"loop": true,
+"name": "w_d_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 170 ), SubResource( 171 ), SubResource( 172 ), SubResource( 173 ), SubResource( 174 ) ],
+"loop": true,
+"name": "w_l_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 175 ), SubResource( 176 ), SubResource( 177 ), SubResource( 42 ), SubResource( 43 ) ],
+"loop": true,
+"name": "w_r_d",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 178 ), SubResource( 179 ), SubResource( 180 ), SubResource( 181 ) ],
+"loop": true,
+"name": "w_u_d",
+"speed": 5.0
+} ]
+
+[sub_resource type="CircleShape2D" id=183]
+radius = 13.3417
+
+[sub_resource type="PhysicsMaterial" id=184]
+
+[sub_resource type="RectangleShape2D" id=185]
+extents = Vector2( 50.5, 17 )
+
+[sub_resource type="PhysicsMaterial" id=186]
+
+[sub_resource type="RectangleShape2D" id=187]
+extents = Vector2( 33.5, 41.5 )
+
+[sub_resource type="PhysicsMaterial" id=188]
+
+[sub_resource type="AtlasTexture" id=189]
+flags = 4
+atlas = ExtResource( 23 )
+region = Rect2( 0, 0, 58, 118 )
+
+[sub_resource type="AtlasTexture" id=190]
+flags = 4
+atlas = ExtResource( 23 )
+region = Rect2( 58, 0, 58, 118 )
+
+[sub_resource type="AtlasTexture" id=191]
+flags = 4
+atlas = ExtResource( 23 )
+region = Rect2( 116, 0, 58, 118 )
+
+[sub_resource type="AtlasTexture" id=192]
+flags = 4
+atlas = ExtResource( 23 )
+region = Rect2( 174, 0, 58, 118 )
+
+[sub_resource type="SpriteFrames" id=193]
+animations = [ {
+"frames": [ SubResource( 189 ), SubResource( 190 ), SubResource( 191 ), SubResource( 192 ) ],
+"loop": true,
+"name": "fire",
+"speed": 10.0
+} ]
+
+[sub_resource type="RectangleShape2D" id=194]
+extents = Vector2( 24.5, 16.1875 )
+
+[sub_resource type="PhysicsMaterial" id=195]
+
+[sub_resource type="RectangleShape2D" id=196]
+extents = Vector2( 18, 9.5 )
+
+[sub_resource type="PhysicsMaterial" id=197]
+
+[sub_resource type="RectangleShape2D" id=198]
+extents = Vector2( 34.5, 10 )
+
+[sub_resource type="PhysicsMaterial" id=199]
+
+[sub_resource type="RectangleShape2D" id=200]
+extents = Vector2( 37, 26.5 )
+
+[sub_resource type="PhysicsMaterial" id=201]
+
+[sub_resource type="RectangleShape2D" id=202]
+extents = Vector2( 39, 15 )
+
+[sub_resource type="PhysicsMaterial" id=59]
+
+[sub_resource type="AtlasTexture" id=1]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 0, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=2]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 48, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=3]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 96, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=4]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 144, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=5]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 192, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=6]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 240, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=7]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 288, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=8]
+flags = 4
+atlas = ExtResource( 1 )
+region = Rect2( 336, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=9]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 0, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=10]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 48, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=11]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 96, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=12]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 144, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=13]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 192, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=14]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 240, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=15]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 288, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=16]
+flags = 4
+atlas = ExtResource( 4 )
+region = Rect2( 336, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=17]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 0, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=18]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 48, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=19]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 96, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=20]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 144, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=21]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 192, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=22]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 240, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=23]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 288, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=24]
+flags = 4
+atlas = ExtResource( 5 )
+region = Rect2( 336, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=25]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 0, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=26]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 48, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=27]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 96, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=28]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 144, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=29]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 192, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=30]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 240, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=31]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 288, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=32]
+flags = 4
+atlas = ExtResource( 3 )
+region = Rect2( 336, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=45]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 0, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=46]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 48, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=47]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 96, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=48]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 144, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=49]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 192, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=50]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 240, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=51]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 288, 0, 48, 64 )
+
+[sub_resource type="AtlasTexture" id=52]
+flags = 4
+atlas = ExtResource( 6 )
+region = Rect2( 336, 0, 48, 64 )
+
+[sub_resource type="SpriteFrames" id=53]
+animations = [ {
+"frames": [ SubResource( 1 ), SubResource( 2 ), SubResource( 3 ), SubResource( 4 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 8 ) ],
+"loop": true,
+"name": "idle",
+"speed": 5.0
+}, {
+"frames": [ SubResource( 9 ), SubResource( 10 ), SubResource( 11 ), SubResource( 12 ), SubResource( 13 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ) ],
+"loop": true,
+"name": "walk_dn",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 17 ), SubResource( 18 ), SubResource( 19 ), SubResource( 20 ), SubResource( 21 ), SubResource( 22 ), SubResource( 23 ), SubResource( 24 ) ],
+"loop": true,
+"name": "walk_lf",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 25 ), SubResource( 26 ), SubResource( 27 ), SubResource( 28 ), SubResource( 29 ), SubResource( 30 ), SubResource( 31 ), SubResource( 32 ) ],
+"loop": true,
+"name": "walk_ri",
+"speed": 15.0
+}, {
+"frames": [ SubResource( 45 ), SubResource( 46 ), SubResource( 47 ), SubResource( 48 ), SubResource( 49 ), SubResource( 50 ), SubResource( 51 ), SubResource( 52 ) ],
+"loop": true,
+"name": "walk_up",
+"speed": 15.0
+} ]
+
+[sub_resource type="CapsuleShape2D" id=54]
+radius = 6.5
+height = 12.0
+
+[sub_resource type="CircleShape2D" id=203]
+radius = 20.7183
+
+[sub_resource type="CapsuleShape2D" id=209]
+radius = 7.5
+height = 12.0
+
+[sub_resource type="CircleShape2D" id=204]
+
+[sub_resource type="CircleShape2D" id=205]
+
+[sub_resource type="CircleShape2D" id=206]
+
+[sub_resource type="RectangleShape2D" id=207]
+extents = Vector2( 19.5, 29 )
+
+[sub_resource type="RectangleShape2D" id=208]
+extents = Vector2( 16.5, 22.5 )
+
+[node name="OGG" type="Node2D"]
+
+[node name="base_sprite" parent="." instance=ExtResource( 15 )]
+position = Vector2( 968, 396 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource( 2 )
+cell_size = Vector2( 32, 32 )
+cell_tile_origin = 1
+centered_textures = true
+format = 1
+tile_data = PoolIntArray( -262131, 0, 0, -262130, 0, 0, -262129, 0, 0, -262128, 0, 0, -262127, 0, 0, -262126, 0, 0, -262125, 0, 0, -262124, 0, 0, -262123, 0, 0, -262122, 0, 0, -262121, 0, 0, -262120, 0, 0, -262119, 0, 0, -262118, 0, 0, -262116, 0, 0, -262115, 0, 0, -262114, 0, 0, -262113, 0, 0, -262112, 0, 0, -262111, 0, 0, -262110, 0, 0, -262109, 0, 0, -262108, 0, 0, -262107, 0, 0, -262106, 0, 0, -262105, 0, 0, -262104, 0, 0, -262103, 0, 0, -196595, 0, 0, -196594, 4, 0, -196593, 4, 0, -196592, 4, 0, -196591, 4, 0, -196590, 4, 0, -196589, 4, 0, -196588, 4, 0, -196587, 4, 0, -196586, 4, 0, -196585, 4, 0, -196584, 4, 0, -196583, 4, 0, -196582, 4, 0, -196581, 4, 0, -196580, 4, 0, -196579, 4, 0, -196578, 4, 0, -196577, 4, 0, -196576, 4, 0, -196575, 4, 0, -196574, 4, 0, -196573, 4, 0, -196572, 4, 0, -196571, 4, 0, -196570, 4, 0, -196569, 4, 0, -196568, 4, 0, -196567, 0, 0, -131059, 0, 0, -131058, 4, 0, -131057, 4, 0, -131056, 4, 0, -131055, 4, 0, -131054, 4, 0, -131053, 4, 0, -131052, 4, 0, -131051, 4, 0, -131050, 4, 0, -131049, 4, 0, -131048, 4, 0, -131047, 4, 0, -131046, 4, 0, -131045, 4, 0, -131044, 4, 0, -131043, 4, 0, -131042, 4, 0, -131041, 4, 0, -131040, 4, 0, -131039, 4, 0, -131038, 4, 0, -131037, 4, 0, -131036, 4, 0, -131035, 4, 0, -131034, 4, 0, -131033, 4, 0, -131032, 4, 0, -131031, 0, 0, -65523, 0, 0, -65522, 4, 0, -65521, 4, 0, -65520, 4, 0, -65519, 4, 0, -65518, 4, 0, -65517, 4, 0, -65516, 4, 0, -65515, 4, 0, -65514, 4, 0, -65513, 4, 0, -65512, 4, 0, -65511, 4, 0, -65510, 4, 0, -65509, 4, 0, -65508, 4, 0, -65507, 4, 0, -65506, 4, 0, -65505, 4, 0, -65504, 4, 0, -65503, 4, 0, -65502, 4, 0, -65501, 4, 0, -65500, 4, 0, -65499, 4, 0, -65498, 4, 0, -65497, 4, 0, -65496, 4, 0, -65495, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 3, 0, 0, 4, 0, 0, 5, 0, 0, 6, 0, 0, 7, 0, 0, 8, 0, 0, 9, 0, 0, 10, 0, 0, 11, 0, 0, 12, 0, 0, 13, 0, 0, 14, 0, 0, 15, 0, 0, 16, 0, 0, 17, 0, 0, 18, 0, 0, 19, 0, 0, 20, 0, 0, 21, 0, 0, 22, 0, 0, 23, 0, 0, 24, 0, 0, 25, 0, 0, 26, 4, 0, 27, 4, 0, 28, 0, 0, 29, 0, 0, 30, 0, 0, 31, 0, 0, 32, 0, 0, 33, 0, 0, 34, 0, 0, 35, 0, 0, 36, 0, 0, 37, 0, 0, 38, 0, 0, 39, 0, 0, 40, 0, 0, 41, 0, 0, 42, 0, 0, 43, 0, 0, 44, 0, 0, 45, 0, 0, 46, 0, 0, 47, 0, 0, 48, 0, 0, 49, 0, 0, 50, 0, 0, 51, 0, 0, 52, 0, 0, 53, 0, 0, 54, 0, 0, 55, 0, 0, 56, 0, 0, 57, 0, 0, 65536, 0, 0, 65537, 1, 0, 65538, 1, 0, 65539, 1, 0, 65540, 4, 0, 65541, 4, 0, 65542, 4, 0, 65543, 4, 0, 65544, 4, 0, 65545, 4, 0, 65546, 4, 0, 65547, 0, 0, 65548, 4, 0, 65549, 4, 0, 65550, 4, 0, 65551, 4, 0, 65552, 4, 0, 65553, 4, 0, 65554, 4, 0, 65555, 4, 0, 65556, 4, 0, 65557, 4, 0, 65558, 4, 0, 65559, 4, 0, 65560, 4, 0, 65561, 4, 0, 65562, 4, 0, 65563, 4, 0, 65564, 4, 0, 65565, 4, 0, 65566, 4, 0, 65567, 4, 0, 65568, 4, 0, 65569, 4, 0, 65570, 4, 0, 65571, 4, 0, 65572, 4, 0, 65573, 4, 0, 65574, 4, 0, 65575, 4, 0, 65576, 4, 0, 65577, 4, 0, 65578, 4, 0, 65579, 0, 0, 65580, 4, 0, 65581, 4, 0, 65582, 4, 0, 65583, 4, 0, 65584, 4, 0, 65585, 4, 0, 65586, 4, 0, 65587, 4, 0, 65588, 4, 0, 65589, 4, 0, 65590, 4, 0, 65591, 4, 0, 65592, 4, 0, 65593, 0, 0, 131072, 0, 0, 131073, 1, 0, 131074, 1, 0, 131075, 1, 0, 131076, 4, 0, 131077, 4, 0, 131078, 4, 0, 131079, 4, 0, 131080, 4, 0, 131081, 4, 0, 131082, 4, 0, 131083, 0, 0, 131084, 4, 0, 131085, 4, 0, 131086, 4, 0, 131087, 4, 0, 131088, 4, 0, 131089, 4, 0, 131090, 4, 0, 131091, 4, 0, 131092, 4, 0, 131093, 4, 0, 131094, 4, 0, 131095, 4, 0, 131096, 4, 0, 131097, 4, 0, 131098, 4, 0, 131099, 4, 0, 131100, 4, 0, 131101, 4, 0, 131102, 4, 0, 131103, 4, 0, 131104, 4, 0, 131105, 4, 0, 131106, 4, 0, 131107, 4, 0, 131108, 4, 0, 131109, 4, 0, 131110, 4, 0, 131111, 4, 0, 131112, 4, 0, 131113, 4, 0, 131114, 4, 0, 131115, 0, 0, 131116, 4, 0, 131117, 4, 0, 131118, 4, 0, 131119, 4, 0, 131120, 4, 0, 131121, 4, 0, 131122, 4, 0, 131123, 4, 0, 131124, 4, 0, 131125, 4, 0, 131126, 4, 0, 131127, 4, 0, 131128, 4, 0, 131129, 0, 0, 131180, 20, 0, 196608, 0, 0, 196609, 4, 0, 196610, 4, 0, 196611, 4, 0, 196612, 4, 0, 196613, 4, 0, 196614, 4, 0, 196615, 4, 0, 196616, 4, 0, 196617, 4, 0, 196618, 4, 0, 196619, 0, 0, 196620, 4, 0, 196621, 4, 0, 196622, 4, 0, 196623, 4, 0, 196624, 4, 0, 196625, 4, 0, 196626, 4, 0, 196627, 4, 0, 196628, 4, 0, 196629, 4, 0, 196630, 4, 0, 196631, 4, 0, 196632, 4, 0, 196633, 4, 0, 196634, 4, 0, 196635, 4, 0, 196636, 4, 0, 196637, 4, 0, 196638, 4, 0, 196639, 4, 0, 196640, 4, 0, 196641, 4, 0, 196642, 4, 0, 196643, 4, 0, 196644, 4, 0, 196645, 4, 0, 196646, 4, 0, 196647, 4, 0, 196648, 4, 0, 196649, 4, 0, 196650, 4, 0, 196651, 0, 0, 196652, 4, 0, 196653, 4, 0, 196654, 4, 0, 196655, 4, 0, 196656, 4, 0, 196657, 4, 0, 196658, 4, 0, 196659, 4, 0, 196660, 4, 0, 196661, 4, 0, 196662, 4, 0, 196663, 4, 0, 196664, 4, 0, 196665, 0, 0, 262144, 0, 0, 262145, 4, 0, 262146, 4, 0, 262147, 4, 0, 262148, 4, 0, 262149, 4, 0, 262150, 4, 0, 262151, 4, 0, 262152, 4, 0, 262153, 4, 0, 262154, 4, 0, 262155, 0, 0, 262156, 4, 0, 262157, 4, 0, 262158, 4, 0, 262159, 4, 0, 262160, 4, 0, 262161, 4, 0, 262162, 4, 0, 262163, 4, 0, 262164, 4, 0, 262165, 4, 0, 262166, 4, 0, 262167, 4, 0, 262168, 4, 0, 262169, 4, 0, 262170, 4, 0, 262171, 4, 0, 262172, 4, 0, 262173, 4, 0, 262174, 4, 0, 262175, 4, 0, 262176, 4, 0, 262177, 4, 0, 262178, 4, 0, 262179, 4, 0, 262180, 4, 0, 262181, 4, 0, 262182, 4, 0, 262183, 4, 0, 262184, 4, 0, 262185, 4, 0, 262186, 4, 0, 262187, 0, 0, 262188, 4, 0, 262189, 4, 0, 262190, 4, 0, 262191, 4, 0, 262192, 4, 0, 262193, 4, 0, 262194, 4, 0, 262195, 4, 0, 262196, 4, 0, 262197, 4, 0, 262198, 4, 0, 262199, 4, 0, 262200, 4, 0, 262201, 0, 0, 327680, 0, 0, 327681, 4, 0, 327682, 4, 0, 327683, 4, 0, 327684, 4, 0, 327685, 4, 0, 327686, 4, 0, 327687, 4, 0, 327688, 4, 0, 327689, 4, 0, 327690, 4, 0, 327691, 0, 0, 327692, 4, 0, 327693, 4, 0, 327694, 4, 0, 327695, 4, 0, 327696, 4, 0, 327697, 4, 0, 327698, 4, 0, 327699, 4, 0, 327700, 4, 0, 327701, 4, 0, 327702, 4, 0, 327703, 4, 0, 327704, 4, 0, 327705, 4, 0, 327706, 4, 0, 327707, 4, 0, 327708, 4, 0, 327709, 4, 0, 327710, 4, 0, 327711, 4, 0, 327712, 4, 0, 327713, 4, 0, 327714, 4, 0, 327715, 4, 0, 327716, 4, 0, 327717, 4, 0, 327718, 4, 0, 327719, 4, 0, 327720, 4, 0, 327721, 4, 0, 327722, 4, 0, 327723, 0, 0, 327724, 4, 0, 327725, 4, 0, 327726, 4, 0, 327727, 4, 0, 327728, 4, 0, 327729, 4, 0, 327730, 4, 0, 327731, 4, 0, 327732, 4, 0, 327733, 4, 0, 327734, 4, 0, 327735, 4, 0, 327736, 4, 0, 327737, 0, 0, 393216, 0, 0, 393217, 1, 0, 393218, 1, 0, 393219, 4, 0, 393220, 4, 0, 393221, 4, 0, 393222, 4, 0, 393223, 4, 0, 393224, 4, 0, 393225, 4, 0, 393226, 4, 0, 393227, 0, 0, 393228, 4, 0, 393229, 4, 0, 393230, 4, 0, 393231, 4, 0, 393232, 4, 0, 393233, 4, 0, 393234, 4, 0, 393235, 4, 0, 393236, 4, 0, 393237, 4, 0, 393238, 4, 0, 393239, 4, 0, 393240, 4, 0, 393241, 4, 0, 393242, 4, 0, 393243, 4, 0, 393244, 4, 0, 393245, 4, 0, 393246, 4, 0, 393247, 4, 0, 393248, 4, 0, 393249, 4, 0, 393250, 4, 0, 393251, 4, 0, 393252, 4, 0, 393253, 4, 0, 393254, 4, 0, 393255, 4, 0, 393256, 4, 0, 393257, 4, 0, 393258, 4, 0, 393259, 0, 0, 393260, 4, 0, 393261, 4, 0, 393262, 4, 0, 393263, 4, 0, 393264, 4, 0, 393265, 4, 0, 393266, 4, 0, 393267, 4, 0, 393268, 4, 0, 393269, 4, 0, 393270, 4, 0, 393271, 4, 0, 393272, 4, 0, 393273, 0, 0, 458752, 0, 0, 458753, 1, 0, 458754, 1, 0, 458755, 4, 0, 458756, 4, 0, 458757, 4, 0, 458758, 4, 0, 458759, 4, 0, 458760, 4, 0, 458761, 4, 0, 458762, 4, 0, 458763, 0, 0, 458764, 4, 0, 458765, 4, 0, 458766, 4, 0, 458767, 4, 0, 458768, 4, 0, 458769, 4, 0, 458770, 4, 0, 458771, 4, 0, 458772, 4, 0, 458773, 4, 0, 458774, 4, 0, 458775, 4, 0, 458776, 4, 0, 458777, 4, 0, 458778, 4, 0, 458779, 4, 0, 458780, 4, 0, 458781, 4, 0, 458782, 4, 0, 458783, 4, 0, 458784, 4, 0, 458785, 4, 0, 458786, 4, 0, 458787, 4, 0, 458788, 4, 0, 458789, 4, 0, 458790, 4, 0, 458791, 4, 0, 458792, 4, 0, 458793, 4, 0, 458794, 4, 0, 458795, 0, 0, 458796, 4, 0, 458797, 4, 0, 458798, 4, 0, 458799, 4, 0, 458800, 4, 0, 458801, 4, 0, 458802, 4, 0, 458803, 4, 0, 458804, 4, 0, 458805, 4, 0, 458806, 4, 0, 458807, 4, 0, 458808, 4, 0, 458809, 0, 0, 524288, 0, 0, 524289, 1, 0, 524290, 1, 0, 524291, 4, 0, 524292, 4, 0, 524293, 4, 0, 524294, 4, 0, 524295, 4, 0, 524296, 4, 0, 524297, 4, 0, 524298, 4, 0, 524299, 0, 0, 524300, 4, 0, 524301, 4, 0, 524302, 4, 0, 524303, 4, 0, 524304, 4, 0, 524305, 4, 0, 524306, 4, 0, 524307, 4, 0, 524308, 4, 0, 524309, 4, 0, 524310, 4, 0, 524311, 4, 0, 524312, 4, 0, 524313, 4, 0, 524314, 4, 0, 524315, 4, 0, 524316, 4, 0, 524317, 4, 0, 524318, 4, 0, 524319, 4, 0, 524320, 4, 0, 524321, 4, 0, 524322, 4, 0, 524323, 4, 0, 524324, 4, 0, 524325, 4, 0, 524326, 4, 0, 524327, 4, 0, 524328, 4, 0, 524329, 4, 0, 524330, 4, 0, 524331, 0, 0, 524332, 4, 0, 524333, 4, 0, 524334, 4, 0, 524335, 4, 0, 524336, 4, 0, 524337, 4, 0, 524338, 4, 0, 524339, 4, 0, 524340, 4, 0, 524341, 4, 0, 524342, 4, 0, 524343, 4, 0, 524344, 4, 0, 524345, 0, 0, 589824, 0, 0, 589825, 0, 0, 589826, 0, 0, 589827, 0, 0, 589828, 0, 0, 589829, 0, 0, 589830, 0, 0, 589831, 0, 0, 589832, 4, 0, 589833, 4, 0, 589834, 4, 0, 589835, 0, 0, 589836, 4, 0, 589837, 4, 0, 589838, 4, 0, 589839, 4, 0, 589840, 4, 0, 589841, 4, 0, 589842, 4, 0, 589843, 4, 0, 589844, 4, 0, 589845, 4, 0, 589846, 4, 0, 589847, 4, 0, 589848, 4, 0, 589849, 4, 0, 589850, 4, 0, 589851, 4, 0, 589852, 4, 0, 589853, 4, 0, 589854, 4, 0, 589855, 4, 0, 589856, 4, 0, 589857, 4, 0, 589858, 4, 0, 589859, 4, 0, 589860, 4, 0, 589861, 4, 0, 589862, 4, 0, 589863, 4, 0, 589864, 4, 0, 589865, 4, 0, 589866, 4, 0, 589867, 0, 0, 589868, 4, 0, 589869, 4, 0, 589870, 4, 0, 589871, 4, 0, 589872, 4, 0, 589873, 4, 0, 589874, 4, 0, 589875, 4, 0, 589876, 4, 0, 589877, 4, 0, 589878, 4, 0, 589879, 4, 0, 589880, 4, 0, 589881, 0, 0, 655360, 0, 0, 655361, 1, 0, 655362, 1, 0, 655363, 1, 0, 655364, 4, 0, 655365, 4, 0, 655366, 4, 0, 655367, 4, 0, 655368, 4, 0, 655369, 4, 0, 655370, 4, 0, 655371, 0, 0, 655372, 4, 0, 655373, 4, 0, 655374, 4, 0, 655375, 4, 0, 655376, 4, 0, 655377, 4, 0, 655378, 4, 0, 655379, 4, 0, 655380, 4, 0, 655381, 4, 0, 655382, 4, 0, 655383, 4, 0, 655384, 4, 0, 655385, 4, 0, 655386, 4, 0, 655387, 4, 0, 655388, 4, 0, 655389, 4, 0, 655390, 4, 0, 655391, 4, 0, 655392, 4, 0, 655393, 4, 0, 655394, 4, 0, 655395, 4, 0, 655396, 4, 0, 655397, 4, 0, 655398, 4, 0, 655399, 4, 0, 655400, 4, 0, 655401, 4, 0, 655402, 4, 0, 655403, 0, 0, 655404, 4, 0, 655405, 4, 0, 655406, 4, 0, 655407, 4, 0, 655408, 4, 0, 655409, 4, 0, 655410, 4, 0, 655411, 4, 0, 655412, 4, 0, 655413, 4, 0, 655414, 4, 0, 655415, 4, 0, 655416, 4, 0, 655417, 0, 0, 720896, 0, 0, 720897, 1, 0, 720898, 1, 0, 720899, 1, 0, 720900, 4, 0, 720901, 4, 0, 720902, 4, 0, 720903, 4, 0, 720904, 4, 0, 720905, 4, 0, 720906, 4, 0, 720907, 0, 0, 720908, 4, 0, 720909, 4, 0, 720910, 4, 0, 720911, 4, 0, 720912, 4, 0, 720913, 4, 0, 720914, 4, 0, 720915, 4, 0, 720916, 4, 0, 720917, 4, 0, 720918, 4, 0, 720919, 4, 0, 720920, 4, 0, 720921, 4, 0, 720922, 4, 0, 720923, 4, 0, 720924, 4, 0, 720925, 4, 0, 720926, 4, 0, 720927, 4, 0, 720928, 4, 0, 720929, 4, 0, 720930, 4, 0, 720931, 4, 0, 720932, 4, 0, 720933, 4, 0, 720934, 4, 0, 720935, 4, 0, 720936, 4, 0, 720937, 4, 0, 720938, 4, 0, 720939, 0, 0, 720940, 4, 0, 720941, 4, 0, 720942, 4, 0, 720943, 4, 0, 720944, 4, 0, 720945, 4, 0, 720946, 4, 0, 720947, 4, 0, 720948, 4, 0, 720949, 4, 0, 720950, 4, 0, 720951, 4, 0, 720952, 4, 0, 720953, 0, 0, 786432, 0, 0, 786433, 1, 0, 786434, 1, 0, 786435, 1, 0, 786436, 4, 0, 786437, 4, 0, 786438, 4, 0, 786439, 4, 0, 786440, 4, 0, 786441, 4, 0, 786442, 4, 0, 786443, 0, 0, 786444, 4, 0, 786445, 4, 0, 786446, 4, 0, 786447, 4, 0, 786448, 4, 0, 786449, 4, 0, 786450, 4, 0, 786451, 4, 0, 786452, 4, 0, 786453, 4, 0, 786454, 4, 0, 786455, 4, 0, 786456, 4, 0, 786457, 4, 0, 786458, 4, 0, 786459, 4, 0, 786460, 4, 0, 786461, 4, 0, 786462, 4, 0, 786463, 4, 0, 786464, 4, 0, 786465, 4, 0, 786466, 4, 0, 786467, 4, 0, 786468, 4, 0, 786469, 4, 0, 786470, 4, 0, 786471, 4, 0, 786472, 4, 0, 786473, 4, 0, 786474, 4, 0, 786475, 0, 0, 786476, 4, 0, 786477, 4, 0, 786478, 4, 0, 786479, 4, 0, 786480, 4, 0, 786481, 4, 0, 786482, 4, 0, 786483, 4, 0, 786484, 4, 0, 786485, 4, 0, 786486, 4, 0, 786487, 4, 0, 786488, 4, 0, 786489, 0, 0, 851968, 0, 0, 851969, 4, 0, 851970, 4, 0, 851971, 4, 0, 851972, 4, 0, 851973, 4, 0, 851974, 4, 0, 851975, 4, 0, 851976, 4, 0, 851977, 4, 0, 851978, 4, 0, 851979, 4, 0, 851980, 4, 0, 851981, 4, 0, 851982, 4, 0, 851983, 4, 0, 851984, 4, 0, 851985, 4, 0, 851986, 4, 0, 851987, 4, 0, 851988, 4, 0, 851989, 4, 0, 851990, 4, 0, 851991, 4, 0, 851992, 4, 0, 851993, 4, 0, 851994, 4, 0, 851995, 4, 0, 851996, 4, 0, 851997, 4, 0, 851998, 4, 0, 851999, 4, 0, 852000, 4, 0, 852001, 4, 0, 852002, 4, 0, 852003, 4, 0, 852004, 4, 0, 852005, 4, 0, 852006, 4, 0, 852007, 4, 0, 852008, 4, 0, 852009, 4, 0, 852010, 4, 0, 852011, 0, 0, 852012, 4, 0, 852013, 4, 0, 852014, 4, 0, 852015, 4, 0, 852016, 4, 0, 852017, 4, 0, 852018, 4, 0, 852019, 4, 0, 852020, 4, 0, 852021, 4, 0, 852022, 4, 0, 852023, 4, 0, 852024, 4, 0, 852025, 0, 0, 917504, 0, 0, 917505, 4, 0, 917506, 4, 0, 917507, 4, 0, 917508, 4, 0, 917509, 4, 0, 917510, 4, 0, 917511, 4, 0, 917512, 4, 0, 917513, 4, 0, 917514, 4, 0, 917515, 4, 0, 917516, 4, 0, 917517, 4, 0, 917518, 4, 0, 917519, 4, 0, 917520, 4, 0, 917521, 4, 0, 917522, 4, 0, 917523, 4, 0, 917524, 4, 0, 917525, 4, 0, 917526, 4, 0, 917527, 4, 0, 917528, 4, 0, 917529, 4, 0, 917530, 4, 0, 917531, 4, 0, 917532, 4, 0, 917533, 4, 0, 917534, 4, 0, 917535, 4, 0, 917536, 4, 0, 917537, 4, 0, 917538, 4, 0, 917539, 4, 0, 917540, 4, 0, 917541, 4, 0, 917542, 4, 0, 917543, 4, 0, 917544, 4, 0, 917545, 4, 0, 917546, 4, 0, 917547, 0, 0, 917548, 4, 0, 917549, 4, 0, 917550, 4, 0, 917551, 4, 0, 917552, 4, 0, 917553, 4, 0, 917554, 4, 0, 917555, 4, 0, 917556, 4, 0, 917557, 4, 0, 917558, 4, 0, 917559, 4, 0, 917560, 4, 0, 917561, 0, 0, 983040, 0, 0, 983041, 4, 0, 983042, 4, 0, 983043, 4, 0, 983044, 4, 0, 983045, 4, 0, 983046, 4, 0, 983047, 4, 0, 983048, 4, 0, 983049, 4, 0, 983050, 4, 0, 983051, 0, 0, 983052, 4, 0, 983053, 4, 0, 983054, 4, 0, 983055, 4, 0, 983056, 4, 0, 983057, 4, 0, 983058, 4, 0, 983059, 4, 0, 983060, 4, 0, 983061, 4, 0, 983062, 4, 0, 983063, 4, 0, 983064, 4, 0, 983065, 4, 0, 983066, 4, 0, 983067, 4, 0, 983068, 4, 0, 983069, 4, 0, 983070, 4, 0, 983071, 4, 0, 983072, 4, 0, 983073, 4, 0, 983074, 4, 0, 983075, 4, 0, 983076, 4, 0, 983077, 4, 0, 983078, 4, 0, 983079, 4, 0, 983080, 4, 0, 983081, 4, 0, 983082, 4, 0, 983083, 0, 0, 983084, 4, 0, 983085, 4, 0, 983086, 4, 0, 983087, 4, 0, 983088, 4, 0, 983089, 4, 0, 983090, 4, 0, 983091, 4, 0, 983092, 4, 0, 983093, 4, 0, 983094, 4, 0, 983095, 4, 0, 983096, 4, 0, 983097, 0, 0, 1048576, 0, 0, 1048577, 4, 0, 1048578, 4, 0, 1048579, 4, 0, 1048580, 4, 0, 1048581, 4, 0, 1048582, 4, 0, 1048583, 4, 0, 1048584, 4, 0, 1048585, 4, 0, 1048586, 4, 0, 1048587, 0, 0, 1048588, 4, 0, 1048589, 4, 0, 1048590, 4, 0, 1048591, 4, 0, 1048592, 4, 0, 1048593, 4, 0, 1048594, 4, 0, 1048595, 4, 0, 1048596, 4, 0, 1048597, 4, 0, 1048598, 4, 0, 1048599, 4, 0, 1048600, 4, 0, 1048601, 4, 0, 1048602, 4, 0, 1048603, 4, 0, 1048604, 4, 0, 1048605, 4, 0, 1048606, 4, 0, 1048607, 4, 0, 1048608, 4, 0, 1048609, 4, 0, 1048610, 4, 0, 1048611, 4, 0, 1048612, 4, 0, 1048613, 4, 0, 1048614, 4, 0, 1048615, 4, 0, 1048616, 4, 0, 1048617, 4, 0, 1048618, 4, 0, 1048619, 0, 0, 1048620, 4, 0, 1048621, 4, 0, 1048622, 4, 0, 1048623, 4, 0, 1048624, 4, 0, 1048625, 4, 0, 1048626, 4, 0, 1048627, 4, 0, 1048628, 4, 0, 1048629, 4, 0, 1048630, 4, 0, 1048631, 4, 0, 1048632, 4, 0, 1048633, 0, 0, 1114112, 0, 0, 1114113, 4, 0, 1114114, 4, 0, 1114115, 4, 0, 1114116, 4, 0, 1114117, 4, 0, 1114118, 4, 0, 1114119, 4, 0, 1114120, 4, 0, 1114121, 4, 0, 1114122, 4, 0, 1114123, 0, 0, 1114124, 4, 0, 1114125, 4, 0, 1114126, 4, 0, 1114127, 4, 0, 1114128, 4, 0, 1114129, 4, 0, 1114130, 4, 0, 1114131, 4, 0, 1114132, 4, 0, 1114133, 4, 0, 1114134, 4, 0, 1114135, 4, 0, 1114136, 4, 0, 1114137, 4, 0, 1114138, 4, 0, 1114139, 4, 0, 1114140, 4, 0, 1114141, 4, 0, 1114142, 4, 0, 1114143, 4, 0, 1114144, 4, 0, 1114145, 4, 0, 1114146, 4, 0, 1114147, 4, 0, 1114148, 4, 0, 1114149, 4, 0, 1114150, 4, 0, 1114151, 4, 0, 1114152, 4, 0, 1114153, 4, 0, 1114154, 4, 0, 1114155, 0, 0, 1114156, 4, 0, 1114157, 4, 0, 1114158, 4, 0, 1114159, 4, 0, 1114160, 4, 0, 1114161, 4, 0, 1114162, 4, 0, 1114163, 4, 0, 1114164, 4, 0, 1114165, 4, 0, 1114166, 4, 0, 1114167, 4, 0, 1114168, 4, 0, 1114169, 0, 0, 1179648, 0, 0, 1179649, 0, 0, 1179650, 0, 0, 1179651, 0, 0, 1179652, 0, 0, 1179653, 0, 0, 1179654, 0, 0, 1179655, 0, 0, 1179656, 4, 0, 1179657, 4, 0, 1179658, 0, 0, 1179659, 0, 0, 1179660, 4, 0, 1179661, 4, 0, 1179662, 4, 0, 1179663, 4, 0, 1179664, 4, 0, 1179665, 4, 0, 1179666, 4, 0, 1179667, 4, 0, 1179668, 4, 0, 1179669, 4, 0, 1179670, 4, 0, 1179671, 4, 0, 1179672, 4, 0, 1179673, 4, 0, 1179674, 4, 0, 1179675, 4, 0, 1179676, 4, 0, 1179677, 4, 0, 1179678, 4, 0, 1179679, 4, 0, 1179680, 4, 0, 1179681, 4, 0, 1179682, 4, 0, 1179683, 4, 0, 1179684, 4, 0, 1179685, 4, 0, 1179686, 4, 0, 1179687, 4, 0, 1179688, 4, 0, 1179689, 4, 0, 1179690, 4, 0, 1179691, 0, 0, 1179692, 0, 0, 1179693, 0, 0, 1179694, 0, 0, 1179695, 0, 0, 1179696, 0, 0, 1179697, 0, 0, 1179698, 4, 0, 1179699, 4, 0, 1179700, 0, 0, 1179701, 0, 0, 1179702, 0, 0, 1179703, 0, 0, 1179704, 0, 0, 1179705, 0, 0, 1245184, 0, 0, 1245185, 4, 0, 1245186, 4, 0, 1245187, 4, 0, 1245188, 4, 0, 1245189, 4, 0, 1245190, 4, 0, 1245191, 4, 0, 1245192, 4, 0, 1245193, 4, 0, 1245194, 4, 0, 1245195, 0, 0, 1245196, 4, 0, 1245197, 4, 0, 1245198, 4, 0, 1245199, 4, 0, 1245200, 4, 0, 1245201, 4, 0, 1245202, 4, 0, 1245203, 4, 0, 1245204, 4, 0, 1245205, 4, 0, 1245206, 4, 0, 1245207, 4, 0, 1245208, 4, 0, 1245209, 4, 0, 1245210, 4, 0, 1245211, 4, 0, 1245212, 4, 0, 1245213, 4, 0, 1245214, 4, 0, 1245215, 4, 0, 1245216, 4, 0, 1245217, 4, 0, 1245218, 4, 0, 1245219, 4, 0, 1245220, 4, 0, 1245221, 4, 0, 1245222, 4, 0, 1245223, 4, 0, 1245224, 4, 0, 1245225, 4, 0, 1245226, 4, 0, 1245227, 4, 0, 1245228, 4, 0, 1245229, 4, 0, 1245230, 4, 0, 1245231, 4, 0, 1245232, 4, 0, 1245233, 4, 0, 1245234, 4, 0, 1245235, 4, 0, 1245236, 4, 0, 1245237, 4, 0, 1245238, 4, 0, 1245239, 4, 0, 1245240, 4, 0, 1245241, 0, 0, 1310720, 0, 0, 1310721, 4, 0, 1310722, 4, 0, 1310723, 4, 0, 1310724, 4, 0, 1310725, 4, 0, 1310726, 4, 0, 1310727, 4, 0, 1310728, 4, 0, 1310729, 4, 0, 1310730, 4, 0, 1310731, 0, 0, 1310732, 4, 0, 1310733, 4, 0, 1310734, 4, 0, 1310735, 4, 0, 1310736, 4, 0, 1310737, 4, 0, 1310738, 4, 0, 1310739, 4, 0, 1310740, 4, 0, 1310741, 4, 0, 1310742, 4, 0, 1310743, 4, 0, 1310744, 4, 0, 1310745, 4, 0, 1310746, 4, 0, 1310747, 4, 0, 1310748, 4, 0, 1310749, 4, 0, 1310750, 4, 0, 1310751, 4, 0, 1310752, 4, 0, 1310753, 4, 0, 1310754, 4, 0, 1310755, 4, 0, 1310756, 4, 0, 1310757, 4, 0, 1310758, 4, 0, 1310759, 4, 0, 1310760, 4, 0, 1310761, 4, 0, 1310762, 4, 0, 1310763, 4, 0, 1310764, 4, 0, 1310765, 4, 0, 1310766, 4, 0, 1310767, 4, 0, 1310768, 4, 0, 1310769, 4, 0, 1310770, 4, 0, 1310771, 4, 0, 1310772, 4, 0, 1310773, 4, 0, 1310774, 4, 0, 1310775, 4, 0, 1310776, 4, 0, 1310777, 0, 0, 1376256, 0, 0, 1376257, 4, 0, 1376258, 4, 0, 1376259, 4, 0, 1376260, 4, 0, 1376261, 4, 0, 1376262, 4, 0, 1376263, 4, 0, 1376264, 4, 0, 1376265, 4, 0, 1376266, 4, 0, 1376267, 0, 0, 1376268, 4, 0, 1376269, 4, 0, 1376270, 4, 0, 1376271, 4, 0, 1376272, 4, 0, 1376273, 4, 0, 1376274, 4, 0, 1376275, 4, 0, 1376276, 4, 0, 1376277, 4, 0, 1376278, 4, 0, 1376279, 4, 0, 1376280, 4, 0, 1376281, 4, 0, 1376282, 4, 0, 1376283, 4, 0, 1376284, 4, 0, 1376285, 4, 0, 1376286, 4, 0, 1376287, 4, 0, 1376288, 4, 0, 1376289, 4, 0, 1376290, 4, 0, 1376291, 4, 0, 1376292, 4, 0, 1376293, 4, 0, 1376294, 4, 0, 1376295, 4, 0, 1376296, 4, 0, 1376297, 4, 0, 1376298, 4, 0, 1376299, 4, 0, 1376300, 4, 0, 1376301, 4, 0, 1376302, 4, 0, 1376303, 4, 0, 1376304, 4, 0, 1376305, 4, 0, 1376306, 4, 0, 1376307, 4, 0, 1376308, 4, 0, 1376309, 4, 0, 1376310, 4, 0, 1376311, 4, 0, 1376312, 4, 0, 1376313, 0, 0, 1441792, 0, 0, 1441793, 4, 0, 1441794, 4, 0, 1441795, 4, 0, 1441796, 4, 0, 1441797, 4, 0, 1441798, 4, 0, 1441799, 4, 0, 1441800, 4, 0, 1441801, 4, 0, 1441802, 4, 0, 1441803, 0, 0, 1441804, 4, 0, 1441805, 4, 0, 1441806, 4, 0, 1441807, 4, 0, 1441808, 4, 0, 1441809, 4, 0, 1441810, 4, 0, 1441811, 4, 0, 1441812, 4, 0, 1441813, 4, 0, 1441814, 4, 0, 1441815, 4, 0, 1441816, 4, 0, 1441817, 4, 0, 1441818, 4, 0, 1441819, 4, 0, 1441820, 4, 0, 1441821, 4, 0, 1441822, 4, 0, 1441823, 4, 0, 1441824, 4, 0, 1441825, 4, 0, 1441826, 4, 0, 1441827, 4, 0, 1441828, 4, 0, 1441829, 4, 0, 1441830, 4, 0, 1441831, 4, 0, 1441832, 4, 0, 1441833, 4, 0, 1441834, 4, 0, 1441835, 4, 0, 1441836, 4, 0, 1441837, 4, 0, 1441838, 4, 0, 1441839, 4, 0, 1441840, 4, 0, 1441841, 4, 0, 1441842, 4, 0, 1441843, 4, 0, 1441844, 4, 0, 1441845, 4, 0, 1441846, 4, 0, 1441847, 4, 0, 1441848, 4, 0, 1441849, 0, 0, 1507328, 0, 0, 1507329, 4, 0, 1507330, 4, 0, 1507331, 0, 0, 1507332, 0, 0, 1507333, 0, 0, 1507334, 0, 0, 1507335, 0, 0, 1507336, 0, 0, 1507337, 0, 0, 1507338, 0, 0, 1507339, 0, 0, 1507340, 0, 0, 1507341, 0, 0, 1507342, 0, 0, 1507343, 0, 0, 1507344, 0, 0, 1507345, 0, 0, 1507346, 0, 0, 1507347, 0, 0, 1507348, 4, 0, 1507349, 4, 0, 1507350, 0, 0, 1507351, 4, 0, 1507352, 4, 0, 1507353, 4, 0, 1507354, 4, 0, 1507355, 4, 0, 1507356, 0, 0, 1507357, 0, 0, 1507358, 0, 0, 1507359, 0, 0, 1507360, 0, 0, 1507361, 0, 0, 1507362, 0, 0, 1507363, 0, 0, 1507364, 0, 0, 1507365, 0, 0, 1507366, 0, 0, 1507367, 0, 0, 1507368, 0, 0, 1507369, 0, 0, 1507370, 0, 0, 1507371, 0, 0, 1507372, 0, 0, 1507373, 4, 0, 1507374, 4, 0, 1507375, 0, 0, 1507376, 0, 0, 1507377, 0, 0, 1507378, 0, 0, 1507379, 0, 0, 1507380, 0, 0, 1507381, 0, 0, 1507382, 0, 0, 1507383, 0, 0, 1507384, 0, 0, 1507385, 0, 0, 1572864, 0, 0, 1572865, 4, 0, 1572866, 4, 0, 1572867, 4, 0, 1572868, 4, 0, 1572869, 4, 0, 1572870, 4, 0, 1572871, 4, 0, 1572872, 4, 0, 1572873, 4, 0, 1572874, 4, 0, 1572875, 4, 0, 1572876, 4, 0, 1572877, 4, 0, 1572878, 4, 0, 1572879, 4, 0, 1572880, 4, 0, 1572881, 4, 0, 1572882, 4, 0, 1572883, 4, 0, 1572884, 4, 0, 1572885, 4, 0, 1572886, 0, 0, 1572887, 4, 0, 1572888, 4, 0, 1572889, 4, 0, 1572890, 4, 0, 1572891, 4, 0, 1572892, 0, 0, 1572893, 4, 0, 1572894, 4, 0, 1572895, 4, 0, 1572896, 4, 0, 1572897, 4, 0, 1572898, 4, 0, 1572899, 4, 0, 1572900, 4, 0, 1572901, 4, 0, 1572902, 4, 0, 1572903, 4, 0, 1572904, 4, 0, 1572905, 4, 0, 1572906, 4, 0, 1572907, 4, 0, 1572908, 0, 0, 1572909, 4, 0, 1572910, 4, 0, 1572911, 0, 0, 1572912, 4, 0, 1572913, 4, 0, 1572914, 4, 0, 1572915, 4, 0, 1572916, 4, 0, 1572917, 4, 0, 1572918, 4, 0, 1572919, 4, 0, 1572920, 4, 0, 1572921, 0, 0, 1638400, 0, 0, 1638401, 4, 0, 1638402, 4, 0, 1638403, 4, 0, 1638404, 4, 0, 1638405, 4, 0, 1638406, 4, 0, 1638407, 4, 0, 1638408, 4, 0, 1638409, 4, 0, 1638410, 4, 0, 1638411, 4, 0, 1638412, 4, 0, 1638413, 4, 0, 1638414, 4, 0, 1638415, 4, 0, 1638416, 4, 0, 1638417, 4, 0, 1638418, 4, 0, 1638419, 4, 0, 1638420, 4, 0, 1638421, 4, 0, 1638422, 0, 0, 1638423, 4, 0, 1638424, 4, 0, 1638425, 0, 0, 1638426, 4, 0, 1638427, 4, 0, 1638428, 0, 0, 1638429, 4, 0, 1638430, 4, 0, 1638431, 4, 0, 1638432, 4, 0, 1638433, 4, 0, 1638434, 4, 0, 1638435, 4, 0, 1638436, 4, 0, 1638437, 4, 0, 1638438, 4, 0, 1638439, 4, 0, 1638440, 4, 0, 1638441, 4, 0, 1638442, 4, 0, 1638443, 4, 0, 1638444, 0, 0, 1638445, 4, 0, 1638446, 4, 0, 1638447, 0, 0, 1638448, 4, 0, 1638449, 4, 0, 1638450, 4, 0, 1638451, 4, 0, 1638452, 4, 0, 1638453, 4, 0, 1638454, 4, 0, 1638455, 4, 0, 1638456, 4, 0, 1638457, 0, 0, 1703936, 0, 0, 1703937, 4, 0, 1703938, 4, 0, 1703939, 4, 0, 1703940, 4, 0, 1703941, 4, 0, 1703942, 4, 0, 1703943, 4, 0, 1703944, 4, 0, 1703945, 4, 0, 1703946, 4, 0, 1703947, 4, 0, 1703948, 4, 0, 1703949, 4, 0, 1703950, 4, 0, 1703951, 4, 0, 1703952, 4, 0, 1703953, 4, 0, 1703954, 4, 0, 1703955, 4, 0, 1703956, 4, 0, 1703957, 4, 0, 1703958, 0, 0, 1703959, 4, 0, 1703960, 4, 0, 1703961, 0, 0, 1703962, 4, 0, 1703963, 4, 0, 1703964, 0, 0, 1703965, 4, 0, 1703966, 4, 0, 1703967, 4, 0, 1703968, 4, 0, 1703969, 4, 0, 1703970, 4, 0, 1703971, 4, 0, 1703972, 4, 0, 1703973, 4, 0, 1703974, 4, 0, 1703975, 4, 0, 1703976, 4, 0, 1703977, 4, 0, 1703978, 4, 0, 1703979, 4, 0, 1703980, 0, 0, 1703981, 4, 0, 1703982, 4, 0, 1703983, 0, 0, 1703984, 4, 0, 1703985, 4, 0, 1703986, 4, 0, 1703987, 4, 0, 1703988, 4, 0, 1703989, 4, 0, 1703990, 4, 0, 1703991, 4, 0, 1703992, 4, 0, 1703993, 0, 0, 1769472, 0, 0, 1769473, 4, 0, 1769474, 4, 0, 1769475, 4, 0, 1769476, 4, 0, 1769477, 4, 0, 1769478, 4, 0, 1769479, 4, 0, 1769480, 4, 0, 1769481, 4, 0, 1769482, 4, 0, 1769483, 4, 0, 1769484, 4, 0, 1769485, 4, 0, 1769486, 4, 0, 1769487, 4, 0, 1769488, 4, 0, 1769489, 4, 0, 1769490, 4, 0, 1769491, 4, 0, 1769492, 4, 0, 1769493, 4, 0, 1769494, 0, 0, 1769495, 4, 0, 1769496, 4, 0, 1769497, 0, 0, 1769498, 4, 0, 1769499, 4, 0, 1769500, 0, 0, 1769501, 4, 0, 1769502, 4, 0, 1769503, 4, 0, 1769504, 4, 0, 1769505, 4, 0, 1769506, 4, 0, 1769507, 4, 0, 1769508, 4, 0, 1769509, 4, 0, 1769510, 4, 0, 1769511, 4, 0, 1769512, 4, 0, 1769513, 4, 0, 1769514, 4, 0, 1769515, 4, 0, 1769516, 4, 0, 1769517, 4, 0, 1769518, 4, 0, 1769519, 4, 0, 1769520, 4, 0, 1769521, 4, 0, 1769522, 4, 0, 1769523, 4, 0, 1769524, 4, 0, 1769525, 4, 0, 1769526, 4, 0, 1769527, 4, 0, 1769528, 4, 0, 1769529, 0, 0, 1835008, 0, 0, 1835009, 4, 0, 1835010, 4, 0, 1835011, 4, 0, 1835012, 4, 0, 1835013, 4, 0, 1835014, 4, 0, 1835015, 4, 0, 1835016, 4, 0, 1835017, 4, 0, 1835018, 4, 0, 1835019, 4, 0, 1835020, 4, 0, 1835021, 4, 0, 1835022, 4, 0, 1835023, 4, 0, 1835024, 4, 0, 1835025, 4, 0, 1835026, 4, 0, 1835027, 4, 0, 1835028, 4, 0, 1835029, 4, 0, 1835030, 0, 0, 1835031, 4, 0, 1835032, 4, 0, 1835033, 0, 0, 1835034, 4, 0, 1835035, 4, 0, 1835036, 0, 0, 1835037, 4, 0, 1835038, 4, 0, 1835039, 4, 0, 1835040, 4, 0, 1835041, 4, 0, 1835042, 4, 0, 1835043, 4, 0, 1835044, 4, 0, 1835045, 4, 0, 1835046, 4, 0, 1835047, 4, 0, 1835048, 4, 0, 1835049, 4, 0, 1835050, 4, 0, 1835051, 4, 0, 1835052, 4, 0, 1835053, 4, 0, 1835054, 4, 0, 1835055, 4, 0, 1835056, 4, 0, 1835057, 4, 0, 1835058, 4, 0, 1835059, 4, 0, 1835060, 4, 0, 1835061, 4, 0, 1835062, 4, 0, 1835063, 4, 0, 1835064, 4, 0, 1835065, 0, 0, 1900544, 0, 0, 1900545, 4, 0, 1900546, 4, 0, 1900547, 4, 0, 1900548, 4, 0, 1900549, 4, 0, 1900550, 4, 0, 1900551, 4, 0, 1900552, 4, 0, 1900553, 4, 0, 1900554, 4, 0, 1900555, 4, 0, 1900556, 4, 0, 1900557, 4, 0, 1900558, 4, 0, 1900559, 4, 0, 1900560, 4, 0, 1900561, 4, 0, 1900562, 4, 0, 1900563, 4, 0, 1900564, 4, 0, 1900565, 4, 0, 1900566, 0, 0, 1900567, 4, 0, 1900568, 4, 0, 1900569, 0, 0, 1900570, 4, 0, 1900571, 4, 0, 1900572, 0, 0, 1900573, 4, 0, 1900574, 4, 0, 1900575, 4, 0, 1900576, 4, 0, 1900577, 4, 0, 1900578, 4, 0, 1900579, 4, 0, 1900580, 4, 0, 1900581, 4, 0, 1900582, 4, 0, 1900583, 4, 0, 1900584, 4, 0, 1900585, 4, 0, 1900586, 4, 0, 1900587, 4, 0, 1900588, 0, 0, 1900589, 4, 0, 1900590, 4, 0, 1900591, 0, 0, 1900592, 4, 0, 1900593, 4, 0, 1900594, 4, 0, 1900595, 4, 0, 1900596, 4, 0, 1900597, 4, 0, 1900598, 4, 0, 1900599, 4, 0, 1900600, 4, 0, 1900601, 0, 0, 1966080, 0, 0, 1966081, 4, 0, 1966082, 4, 0, 1966083, 4, 0, 1966084, 4, 0, 1966085, 4, 0, 1966086, 4, 0, 1966087, 4, 0, 1966088, 4, 0, 1966089, 4, 0, 1966090, 4, 0, 1966091, 4, 0, 1966092, 4, 0, 1966093, 4, 0, 1966094, 4, 0, 1966095, 4, 0, 1966096, 4, 0, 1966097, 4, 0, 1966098, 4, 0, 1966099, 4, 0, 1966100, 4, 0, 1966101, 4, 0, 1966102, 0, 0, 1966103, 4, 0, 1966104, 4, 0, 1966105, 0, 0, 1966106, 4, 0, 1966107, 4, 0, 1966108, 0, 0, 1966109, 4, 0, 1966110, 4, 0, 1966111, 4, 0, 1966112, 4, 0, 1966113, 4, 0, 1966114, 4, 0, 1966115, 4, 0, 1966116, 4, 0, 1966117, 4, 0, 1966118, 4, 0, 1966119, 4, 0, 1966120, 4, 0, 1966121, 4, 0, 1966122, 4, 0, 1966123, 4, 0, 1966124, 0, 0, 1966125, 4, 0, 1966126, 4, 0, 1966127, 0, 0, 1966128, 4, 0, 1966129, 4, 0, 1966130, 4, 0, 1966131, 4, 0, 1966132, 4, 0, 1966133, 4, 0, 1966134, 4, 0, 1966135, 4, 0, 1966136, 4, 0, 1966137, 0, 0, 2031616, 0, 0, 2031617, 0, 0, 2031618, 0, 0, 2031619, 0, 0, 2031620, 0, 0, 2031621, 0, 0, 2031622, 0, 0, 2031623, 0, 0, 2031624, 0, 0, 2031625, 0, 0, 2031626, 0, 0, 2031627, 0, 0, 2031628, 0, 0, 2031629, 0, 0, 2031630, 0, 0, 2031631, 0, 0, 2031632, 0, 0, 2031633, 0, 0, 2031634, 0, 0, 2031635, 0, 0, 2031636, 0, 0, 2031637, 0, 0, 2031638, 0, 0, 2031639, 4, 0, 2031640, 4, 0, 2031641, 0, 0, 2031642, 4, 0, 2031643, 4, 0, 2031644, 0, 0, 2031645, 0, 0, 2031646, 0, 0, 2031647, 0, 0, 2031648, 0, 0, 2031649, 0, 0, 2031650, 0, 0, 2031651, 0, 0, 2031652, 0, 0, 2031653, 0, 0, 2031654, 0, 0, 2031655, 0, 0, 2031656, 0, 0, 2031657, 0, 0, 2031658, 0, 0, 2031659, 0, 0, 2031660, 0, 0, 2031661, 0, 0, 2031662, 0, 0, 2031663, 0, 0, 2031664, 0, 0, 2031665, 0, 0, 2031666, 0, 0, 2031667, 0, 0, 2031668, 0, 0, 2031669, 0, 0, 2031670, 0, 0, 2031671, 0, 0, 2031672, 0, 0, 2031673, 0, 0 )
+
+[node name="table2" type="StaticBody2D" parent="."]
+position = Vector2( 193, 448 )
+z_index = 5
+physics_material_override = SubResource( 57 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="table2"]
+position = Vector2( 2, -17 )
+scale = Vector2( 0.45, 0.48 )
+texture = ExtResource( 11 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="table2"]
+shape = SubResource( 58 )
+
+[node name="table" type="StaticBody2D" parent="."]
+position = Vector2( 185, 159 )
+z_index = 5
+physics_material_override = SubResource( 57 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="table"]
+position = Vector2( 2, -17 )
+scale = Vector2( 0.45, 0.48 )
+texture = ExtResource( 11 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="table"]
+shape = SubResource( 58 )
+
+[node name="bed" type="StaticBody2D" parent="."]
+position = Vector2( 1455, 93 )
+physics_material_override = SubResource( 62 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="bed"]
+position = Vector2( 2, -34 )
+scale = Vector2( 1.13646, 1.875 )
+texture = ExtResource( 8 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bed"]
+shape = SubResource( 63 )
+
+[node name="enemy" type="KinematicBody2D" parent="."]
+position = Vector2( 197, 834 )
+scale = Vector2( 2, 2 )
+script = ExtResource( 14 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="enemy"]
+scale = Vector2( 0.215625, 0.190789 )
+frames = SubResource( 133 )
+animation = "walk_R"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy"]
+visible = false
+shape = SubResource( 134 )
+one_way_collision = true
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="RayCast2D" type="RayCast2D" parent="enemy"]
+rotation = 4.71239
+enabled = true
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="AttackArea" type="Area2D" parent="enemy" groups=["enemy_attack"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy/AttackArea"]
+position = Vector2( 5, 1 )
+shape = SubResource( 210 )
+
+[node name="clock" type="StaticBody2D" parent="."]
+position = Vector2( 1808, 2 )
+physics_material_override = SubResource( 60 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="clock"]
+scale = Vector2( 0.841667, 1.08 )
+texture = ExtResource( 12 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="clock"]
+shape = SubResource( 61 )
+
+[node name="Navigation2D" type="Navigation2D" parent="."]
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="NavigationPolygonInstance" type="NavigationPolygonInstance" parent="Navigation2D"]
+navpoly = SubResource( 135 )
+
+[node name="Navigation_dog" type="Navigation2D" parent="."]
+__meta__ = {
+"_edit_group_": true,
+"_edit_lock_": true
+}
+
+[node name="NavigationPolygonInstance" type="NavigationPolygonInstance" parent="Navigation_dog"]
+visible = false
+navpoly = SubResource( 135 )
+
+[node name="bench" type="StaticBody2D" parent="."]
+position = Vector2( 419, 46 )
+z_index = 5
+physics_material_override = SubResource( 55 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="bench"]
+position = Vector2( 13, -28 )
+texture = ExtResource( 10 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bench"]
+position = Vector2( 5, -9 )
+shape = SubResource( 56 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="dog" type="KinematicBody2D" parent="."]
+position = Vector2( 429, 854 )
+script = ExtResource( 16 )
+__meta__ = {
+"_edit_group_": true
+}
+chase_speed = 180.0
+vision_range = 300.0
+search_duration = 1.0
+arrival_tolerance = 5.0
+lose_sight_buffer = 20.0
+repath_interval = 1.0
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="dog"]
+scale = Vector2( 1, 0.958333 )
+frames = SubResource( 182 )
+animation = "idle_st_r"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="dog"]
+shape = SubResource( 183 )
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="RayCast2D" type="RayCast2D" parent="dog"]
+rotation = -1.5708
+enabled = true
+cast_to = Vector2( -1, 85 )
+
+[node name="tv_table" type="StaticBody2D" parent="."]
+position = Vector2( 1119, 54 )
+z_index = 5
+physics_material_override = SubResource( 184 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="tv_table"]
+position = Vector2( 5, -14 )
+scale = Vector2( 0.875, 0.92 )
+texture = ExtResource( 20 )
+
+[node name="Sprite2" type="Sprite" parent="tv_table"]
+position = Vector2( 6, -52 )
+scale = Vector2( 0.875, 0.92 )
+texture = ExtResource( 19 )
+
+[node name="Sprite3" type="Sprite" parent="tv_table"]
+position = Vector2( -33, -36 )
+scale = Vector2( 0.483333, 0.58 )
+texture = ExtResource( 18 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="tv_table"]
+position = Vector2( 0.5, 7 )
+shape = SubResource( 185 )
+
+[node name="mirror_table" type="StaticBody2D" parent="."]
+position = Vector2( 1638, 25 )
+physics_material_override = SubResource( 186 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="mirror_table"]
+scale = Vector2( 0.875, 0.92 )
+texture = ExtResource( 21 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="mirror_table"]
+position = Vector2( -2.5, -1 )
+shape = SubResource( 187 )
+
+[node name="fireplace" type="StaticBody2D" parent="."]
+position = Vector2( 368, 762 )
+physics_material_override = SubResource( 188 )
+script = ExtResource( 24 )
+
+[node name="Sprite" type="Sprite" parent="fireplace"]
+position = Vector2( -11.125, 11.5 )
+scale = Vector2( 0.53125, 0.69 )
+z_index = 5
+texture = ExtResource( 22 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="fireplace"]
+position = Vector2( -19.2365, 24.625 )
+scale = Vector2( 0.284017, 0.197034 )
+z_index = 5
+frames = SubResource( 193 )
+animation = "fire"
+frame = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fireplace"]
+position = Vector2( -13.5, 25.1875 )
+shape = SubResource( 194 )
+
+[node name="arcade" type="StaticBody2D" parent="."]
+position = Vector2( 1359, 280 )
+z_index = 5
+physics_material_override = SubResource( 195 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="arcade"]
+scale = Vector2( 0.641667, 0.66 )
+texture = ExtResource( 25 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="arcade"]
+position = Vector2( -6, 22 )
+shape = SubResource( 196 )
+
+[node name="pause_ui" type="CanvasLayer" parent="."]
+pause_mode = 2
+script = ExtResource( 42 )
+
+[node name="CenterContainer" type="CenterContainer" parent="pause_ui"]
+margin_left = 398.0
+margin_top = 100.0
+margin_right = 998.0
+margin_bottom = 600.0
+
+[node name="Panel" type="Panel" parent="pause_ui/CenterContainer"]
+margin_left = 150.0
+margin_top = 150.0
+margin_right = 450.0
+margin_bottom = 350.0
+rect_min_size = Vector2( 300, 200 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="pause_ui/CenterContainer/Panel"]
+margin_left = 127.0
+margin_top = 60.0
+margin_right = 192.0
+margin_bottom = 140.0
+
+[node name="RESUME" type="Button" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_right = 65.0
+margin_bottom = 20.0
+text = "RESUME"
+
+[node name="Control" type="Control" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_top = 24.0
+margin_right = 65.0
+margin_bottom = 24.0
+
+[node name="RESTART" type="Button" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_top = 28.0
+margin_right = 65.0
+margin_bottom = 48.0
+text = "RESTART"
+
+[node name="Control2" type="Control" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_top = 52.0
+margin_right = 65.0
+margin_bottom = 52.0
+
+[node name="QUIT" type="Button" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_top = 56.0
+margin_right = 65.0
+margin_bottom = 76.0
+text = "QUIT"
+
+[node name="Control3" type="Control" parent="pause_ui/CenterContainer/Panel/VBoxContainer"]
+margin_top = 80.0
+margin_right = 65.0
+margin_bottom = 80.0
+
+[node name="table_boom" type="StaticBody2D" parent="."]
+position = Vector2( 750, 50 )
+z_index = 5
+physics_material_override = SubResource( 197 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="table_boom"]
+scale = Vector2( 1.01072, 0.89 )
+texture = ExtResource( 28 )
+
+[node name="Sprite2" type="Sprite" parent="table_boom"]
+position = Vector2( -29, -36 )
+scale = Vector2( 0.239583, 0.315 )
+texture = ExtResource( 30 )
+
+[node name="Sprite3" type="Sprite" parent="table_boom"]
+position = Vector2( 25, -28 )
+scale = Vector2( 0.153125, 0.1575 )
+texture = ExtResource( 29 )
+
+[node name="Sprite4" type="Sprite" parent="table_boom"]
+position = Vector2( -4, -35 )
+scale = Vector2( 0.311458, 0.2975 )
+texture = ExtResource( 27 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="table_boom"]
+position = Vector2( -2, -4 )
+shape = SubResource( 198 )
+
+[node name="bathtub" type="StaticBody2D" parent="."]
+position = Vector2( 974, 780 )
+z_index = 5
+physics_material_override = SubResource( 199 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="bathtub"]
+scale = Vector2( 0.841667, 1.08 )
+texture = ExtResource( 26 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bathtub"]
+position = Vector2( -4, 22.5 )
+shape = SubResource( 200 )
+
+[node name="trophy_table" type="StaticBody2D" parent="."]
+position = Vector2( 871, 285 )
+z_index = 5
+physics_material_override = SubResource( 201 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="trophy_table"]
+position = Vector2( 0, 1 )
+scale = Vector2( 1, 0.97 )
+texture = ExtResource( 31 )
+
+[node name="Sprite2" type="Sprite" parent="trophy_table"]
+position = Vector2( -28, 16.75 )
+scale = Vector2( 0.2, 0.195 )
+texture = ExtResource( 32 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="trophy_table"]
+show_behind_parent = true
+position = Vector2( -2, 33 )
+shape = SubResource( 202 )
+
+[node name="piano" type="StaticBody2D" parent="."]
+position = Vector2( 1297, 100 )
+physics_material_override = SubResource( 59 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="piano"]
+scale = Vector2( 0.875, 0.92 )
+texture = ExtResource( 9 )
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="piano"]
+position = Vector2( -213, 39 )
+polygon = PoolVector2Array( 223, -82, 166, -31, 176, 3, 181, -21, 225, -21, 228, 2, 236, -21, 246, -21, 249, 4, 254, -22, 261, -22, 262, -35 )
+
+[node name="player" type="KinematicBody2D" parent="." groups=["player"]]
+position = Vector2( 859, 435 )
+scale = Vector2( 2, 2 )
+z_index = 10
+script = ExtResource( 7 )
+
+[node name="AnimatedSprite" type="AnimatedSprite" parent="player"]
+position = Vector2( 0, 1 )
+frames = SubResource( 53 )
+animation = "walk_ri"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player"]
+position = Vector2( 0, -1.5 )
+shape = SubResource( 54 )
+one_way_collision = true
+__meta__ = {
+"_edit_lock_": true
+}
+
+[node name="Camera2D" type="Camera2D" parent="player"]
+scale = Vector2( 0.524445, -1.18925 )
+current = true
+process_mode = 0
+
+[node name="interactions" type="Area2D" parent="player"]
+script = ExtResource( 33 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/interactions"]
+visible = false
+shape = SubResource( 203 )
+
+[node name="hurt" type="Area2D" parent="player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/hurt"]
+shape = SubResource( 209 )
+
+[node name="key_wooden" type="Area2D" parent="."]
+position = Vector2( 441, 161 )
+z_index = 50
+collision_layer = 2
+script = ExtResource( 35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="key_wooden"]
+scale = Vector2( 0.333333, 0.3125 )
+texture = ExtResource( 34 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="key_wooden"]
+shape = SubResource( 204 )
+
+[node name="Label" type="Label" parent="key_wooden"]
+visible = false
+margin_right = 40.0
+margin_bottom = 14.0
+text = "PRESS E TO COLLECT KEY"
+align = 1
+
+[node name="key_copper" type="Area2D" parent="."]
+position = Vector2( 621, 287 )
+z_index = 50
+collision_layer = 2
+script = ExtResource( 37 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="key_copper"]
+scale = Vector2( 0.333333, 0.3125 )
+texture = ExtResource( 36 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="key_copper"]
+shape = SubResource( 205 )
+
+[node name="Label" type="Label" parent="key_copper"]
+visible = false
+margin_left = -203.0
+margin_top = -27.0
+margin_right = -48.0
+margin_bottom = -13.0
+text = "PRESS E TO COLLECT KEY"
+
+[node name="key_gold" type="Area2D" parent="."]
+position = Vector2( 559, 369 )
+z_index = 50
+collision_layer = 2
+script = ExtResource( 39 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Sprite" type="Sprite" parent="key_gold"]
+scale = Vector2( 0.333333, 0.3125 )
+texture = ExtResource( 38 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="key_gold"]
+shape = SubResource( 206 )
+
+[node name="Label" type="Label" parent="key_gold"]
+visible = false
+margin_left = -119.0
+margin_top = -171.0
+margin_right = 36.0
+margin_bottom = -157.0
+text = "PRESS E TO COLLECT KEY"
+align = 1
+
+[node name="door" type="Area2D" parent="."]
+position = Vector2( 882, -118 )
+script = ExtResource( 41 )
+
+[node name="Sprite" type="Sprite" parent="door"]
+scale = Vector2( 0.3, 0.3 )
+texture = ExtResource( 40 )
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door"]
+light_mask = 3
+position = Vector2( 0, 1 )
+shape = SubResource( 207 )
+
+[node name="Label" type="Label" parent="door"]
+margin_right = 40.0
+margin_bottom = 14.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="door"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door/StaticBody2D"]
+position = Vector2( 0.5, -3.5 )
+shape = SubResource( 208 )
+
+[node name="winning" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="winning"]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Label" type="Label" parent="winning/Panel"]
+margin_right = 40.0
+margin_bottom = 14.0
+text = "YOU ESCAPED!!!!!"
+
+[node name="RESTART" type="Button" parent="winning/Panel"]
+margin_left = -1.0
+margin_top = 41.0
+margin_right = 64.0
+margin_bottom = 61.0
+text = "RESTART"
+
+[connection signal="pressed" from="pause_ui/CenterContainer/Panel/VBoxContainer/RESUME" to="pause_ui" method="_on_RESUME_pressed"]
+[connection signal="pressed" from="pause_ui/CenterContainer/Panel/VBoxContainer/RESTART" to="pause_ui" method="_on_RESTART_pressed"]
+[connection signal="pressed" from="pause_ui/CenterContainer/Panel/VBoxContainer/QUIT" to="pause_ui" method="_on_QUIT_pressed"]
+[connection signal="area_entered" from="player/interactions" to="player" method="_on_interactions_area_entered"]
+[connection signal="area_exited" from="player/interactions" to="player" method="_on_interactions_area_exited"]
+[connection signal="body_entered" from="player/hurt" to="player" method="_on_hurt_body_entered"]
+[connection signal="body_entered" from="door" to="door" method="_on_Door_body_entered"]
+[connection signal="pressed" from="winning/Panel/RESTART" to="pause_ui" method="_on_RESTART_pressed"]
